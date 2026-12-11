@@ -24,7 +24,6 @@
   </ul>
 </nav>
 
-<!-- ======================= HERO ======================= -->
 <header class="hero" id="top">
   <canvas id="hero-canvas" aria-hidden="true"></canvas>
   <div class="hero-content">
@@ -47,14 +46,13 @@
         BibTeX
       </a>
     </div>
-    <div class="stats" id="hero-stats"><!-- filled from data/results.js --></div>
+    <div class="stats" id="hero-stats"></div>
   </div>
   <div class="scroll-cue">Scroll</div>
 </header>
 
 <main>
 
-<!-- ======================= IDEA ======================= -->
 <section class="block" id="idea">
   <div class="wrap">
     <div class="eyebrow">The idea</div>
@@ -103,7 +101,6 @@
   </div>
 </section>
 
-<!-- ======================= METHOD ======================= -->
 <section class="block" id="method">
   <div class="wrap">
     <div class="eyebrow">Method</div>
@@ -190,7 +187,6 @@
   </div>
 </section>
 
-<!-- ======================= FOLDING AND COST ======================= -->
 <section class="block" id="efficiency">
   <div class="wrap">
     <div class="eyebrow">Folding and cost</div>
@@ -209,7 +205,6 @@
   </div>
 </section>
 
-<!-- ======================= CONVERSION (method) ======================= -->
 <section class="block" id="convert">
   <div class="wrap">
     <div class="eyebrow">Conversion</div>
@@ -229,12 +224,11 @@
   </div>
 </section>
 
-<!-- ======================= RESULTS ======================= -->
 <section class="block" id="results">
   <div class="wrap">
     <div class="eyebrow">Results</div>
     <h2>MHA-level quality with about half the attention parameters.</h2>
-    <p class="lede">GT-MHA trained from scratch on BERT with GLUE, TinyStories language modeling and generation, and 1.3B-parameter FineWeb-Edu pretraining,
+    <p class="lede">GT-MHA trained from scratch on BERT with GLUE and on TinyStories language modeling and generation,
       and converted from a pretrained 0.9B vision-language-action policy.</p>
 
     <h3 class="group-title">Training from scratch</h3>
@@ -242,13 +236,11 @@
     <div class="result-tabs toggle" id="result-tabs">
       <button class="on" data-panel="p-glue">BERT · GLUE</button>
       <button data-panel="p-tiny">TinyStories</button>
-      <button data-panel="p-fineweb">FineWeb-Edu 1.3B</button>
-    </div>
+          </div>
 
     <div class="panel on" id="p-glue"></div>
     <div class="panel" id="p-tiny"></div>
-    <div class="panel" id="p-fineweb"></div>
-
+    
     <h3 class="group-title">Converting a trained policy: X-VLA</h3>
     <div id="p-vla"></div>
 
@@ -268,7 +260,6 @@
 </section>
 
 
-<!-- ======================= CITE ======================= -->
 <section class="block" id="cite">
   <div class="wrap">
     <div class="eyebrow">Citation</div>

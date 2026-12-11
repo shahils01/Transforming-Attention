@@ -136,6 +136,7 @@
   /* ---------- FineWeb-Edu ---------- */
   (function () {
     const F = R.fineweb, el = document.getElementById("p-fineweb");
+    if (!el || !F) return;     // the FineWeb-Edu panel is hidden for now (commented out in index.html)
     el.innerHTML = `
       <div class="grid-2">
         <div class="card"><h3>Validation loss during pretraining</h3><div class="chart" id="fw-chart"></div></div>
